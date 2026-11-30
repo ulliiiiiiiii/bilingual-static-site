@@ -16,7 +16,9 @@ the parts that are easy to get wrong:
 ## Quick start
 
 ```sh
-pip install git+https://github.com/ulliiiiiiiii/bilingual-static-site
+git clone https://github.com/ulliiiiiiiii/bilingual-static-site
+cd bilingual-static-site
+pipx install .
 bilingual-site build example/            # writes example/dist/
 python3 -m http.server -d example/dist   # look at it on http://localhost:8000/
 ```
